@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* That's it! No more @tailwind base/components/utilities */
+
+body {
+  @apply bg-slate-50 antialiased;
+}
